@@ -140,13 +140,15 @@ body {
 .heart-button span {
     display: inline-block;
     animation: heartbeat 2.2s ease-in-out infinite;
+    font-size: 35px;
     transform-origin: center;
 }
 
 .tap-text {
     margin-top: 13px;
     color: var(--muted);
-    font-size: 9px;
+    font-size: 12px;
+    font-weight: bolder;
     letter-spacing: 3px;
 }
 
@@ -154,6 +156,7 @@ body {
     margin-top: 35px;
     color: var(--gold);
     font-size: 12px;
+    font-weight: 900;
     letter-spacing: 4px;
 }
 
