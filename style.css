@@ -13,12 +13,32 @@
     display: none !important;
 }
 
-:root {
+/* :root {
     --cream: #f8f5ed;
     --green: #34483c;
     --gold: #b69a60;
     --light-gold: #dfd1ae;
     --muted: #8c887c;
+} */
+
+/* :root {
+  color-scheme: light;
+
+  --cream: #f3eee2;
+  --green: #293c30;
+  --gold: #98783f;
+  --light-gold: #c9b582;
+  --muted: #716b60;
+} */
+
+:root {
+    color-scheme: light;
+
+    --cream: #faf7ef;
+    --green: #405447;
+    --gold: #aa905d;
+    --light-gold: #dfd1ae;
+    --muted: #827d72;
 }
 
 html {
@@ -119,7 +139,8 @@ body {
 
 .heart-button span {
     display: inline-block;
-    animation: heartbeat 1.2s ease-in-out infinite;
+    animation: heartbeat 2.2s ease-in-out infinite;
+    transform-origin: center;
 }
 
 .tap-text {
@@ -1024,7 +1045,7 @@ body {
 
 /* Reduce motion for accessibility */
 
-@media (prefers-reduced-motion: reduce) {
+/* @media (prefers-reduced-motion: reduce) {
 
     *,
     *::before,
@@ -1034,6 +1055,29 @@ body {
         transition-duration: 0.01ms !important;
     }
 
+} */
+
+/* Accessibility: reduce decorative motion without breaking functionality */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto !important;
+    }
+
+    .heart-button span {
+        animation: heartbeat 2.2s ease-in-out infinite !important;
+    }
+
+    .music-button.playing {
+        animation: none !important;
+    }
+
+    * {
+        transition-duration: 0.01ms !important;
+    }
+
+    .petal {
+        animation-duration: 9s !important;
+    }
 }
 
 @media (max-width: 600px) {
