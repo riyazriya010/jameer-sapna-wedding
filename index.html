@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f5ed">
+
+    <title>The Nikah of M. Jameer Ahamad & S. Sapna Banu</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- OPENING PAGE -->
+
+    <section class="landing-page" id="landingPage">
+
+        <div class="invitation-content">
+
+            <p class="invitation-heading">THE NIKKAH OF</p>
+
+            <h1 class="couple-names">
+                M. Jameer Ahamad
+                <span>&</span>
+                S. Sapna Banu
+            </h1>
+
+            <button
+                class="heart-button"
+                id="openInvitation"
+                aria-label="Open wedding invitation">
+
+                <span>♥</span>
+
+            </button>
+
+            <p class="tap-text">TAP TO OPEN</p>
+
+            <p class="wedding-date">27 · 12 · 2026</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN INVITATION -->
+
+    <main class="main-invitation" id="mainInvitation" hidden>
+
+        <!-- Background petals -->
+        <div class="petal-container" id="petalContainer"
+             aria-hidden="true"></div>
+
+
+        <!-- MUSIC PLAYER -->
+
+        <div class="music-control" id="musicControl" hidden>
+
+            <button
+                id="musicToggle"
+                class="music-button"
+                aria-label="Pause background music"
+                title="Pause music">
+
+                <span id="musicIcon">Ⅱ</span>
+
+            </button>
+
+        </div>
+
+        <audio id="backgroundMusic" loop preload="auto">
+            <source src="assets/wedding-naseed.mp3" type="audio/mpeg">
+        </audio>
+
+
+        <div class="invitation-wrapper">
+
+
+            <!-- ==================================
+                 PAGE 1: WEDDING INVITATION
+            =================================== -->
+
+            <section class="invitation-page page-one">
+
+                <div class="page-content">
+
+                    <p class="arabic basmala" lang="ar" dir="rtl">
+                        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                    </p>
+
+                    <p class="gold-heading">
+                        WITH THE BLESSINGS OF ALLAH
+                    </p>
+
+                    <p class="invitation-intro">
+                        We joyfully invite you to the Nikah of
+                    </p>
+
+                    <h1 class="person-name">
+                        M. Jameer Ahamad
+                    </h1>
+
+                    <p class="person-details">
+                        B.A. (Fashion Tech) · Aabitha Mobiles, Coimbatore
+                    </p>
+
+                    <p class="family-details">
+                        S/o Mr. R. Mohammed Saleem & Mrs. M. Aabitha Begum
+                    </p>
+
+                    <div class="couple-divider">
+                        <span></span>
+                        <b>&</b>
+                        <span></span>
+                    </div>
+
+                    <h1 class="person-name">
+                        S. Sapna Banu
+                    </h1>
+
+                    <p class="family-details">
+                        D/o Mr. M. Sathik Basha & Mrs. S. Barkath Nisha
+                    </p>
+
+                    <div class="ornament-divider">
+                        <span></span>
+                        <b>❧</b>
+                        <span></span>
+                    </div>
+
+                    <p class="ceremony-date">
+                        SUNDAY · 27 DECEMBER 2026
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==================================
+                 PAGE 2: PRAYER
+            =================================== -->
+
+            <section class="invitation-page page-two">
+
+                <div class="page-content">
+
+                    <p class="gold-heading">
+                        A PRAYER FOR THE COUPLE
+                    </p>
+
+                    <p class="arabic prayer-arabic"
+                       lang="ar" dir="rtl">
+
+                        بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ،
+                        وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+
+                    </p>
+
+                    <div class="ornament-divider">
+                        <span></span>
+                        <b>❧</b>
+                        <span></span>
+                    </div>
+
+                    <p class="prayer-translation">
+                        “May Allah bless you, and shower His
+                        blessings upon you, and join you
+                        together in goodness”
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==================================
+                 PAGE 3: SCRATCH CARD
+            =================================== -->
+
+            <section class="invitation-page page-three">
+
+                <div class="page-content">
+
+                    <p class="gold-heading">
+                        A SPECIAL MOMENT AWAITS
+                    </p>
+
+                    <h2 class="section-title">
+                        Uncover Our Special Day
+                    </h2>
+
+                    <p class="scratch-instruction">
+                        Scratch the golden surface to reveal our special day
+                    </p>
+
+                    <div class="scratch-container">
+
+                        <div class="scratch-reveal">
+
+                            <p class="reveal-heading">
+                                MARK YOUR CALENDAR
+                            </p>
+
+                            <h2 class="reveal-date">
+                                27 <span>·</span> 12 <span>·</span> 2026
+                            </h2>
+
+                            <p class="reveal-day">
+                                Sunday, 27 December 2026
+                            </p>
+
+                            <p class="reveal-venue">
+                                RUKMANI MAHAL
+                            </p>
+
+                        </div>
+
+                        <canvas
+                            id="scratchCanvas"
+                            aria-label="Scratch to reveal the wedding date">
+                        </canvas>
+
+                    </div>
+
+                    <p class="scratch-hint">
+                        Use your finger or mouse to scratch
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==================================
+                 PAGE 4: CALENDAR & COUNTDOWN
+            =================================== -->
+
+            <section class="invitation-page page-four">
+
+                <div class="page-content">
+
+                    <p class="gold-heading">
+                        THE BIG DAY
+                    </p>
+
+                    <h2 class="countdown-title">
+                        Counting the
+                        <span>Days</span>
+                    </h2>
+
+                    <p class="calendar-month">
+                        DECEMBER 2026
+                    </p>
+
+                    <div class="calendar">
+
+                        <div class="calendar-weekdays">
+
+                            <span>S</span>
+                            <span>M</span>
+                            <span>T</span>
+                            <span>W</span>
+                            <span>T</span>
+                            <span>F</span>
+                            <span>S</span>
+
+                        </div>
+
+                        <div
+                            class="calendar-days"
+                            id="calendarDays">
+                        </div>
+
+                    </div>
+
+                    <p class="countdown-event-date">
+                        Sunday, 27 December 2026
+                    </p>
+
+                    <p class="hijri-date">
+                        WITH THE BLESSINGS OF ALLAH
+                    </p>
+
+
+                    <!-- LIVE COUNTDOWN -->
+
+                    <div class="countdown-container">
+
+                        <div class="countdown-box">
+                            <span id="days">00</span>
+                            <small>DAYS</small>
+                        </div>
+
+                        <div class="countdown-box">
+                            <span id="hours">00</span>
+                            <small>HOURS</small>
+                        </div>
+
+                        <div class="countdown-box">
+                            <span id="minutes">00</span>
+                            <small>MINUTES</small>
+                        </div>
+
+                        <div class="countdown-box">
+                            <span id="seconds">00</span>
+                            <small>SECONDS</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==================================
+                 PAGE 5: CEREMONY DETAILS
+            =================================== -->
+
+            <section class="invitation-page page-five">
+
+                <div class="page-content">
+
+                    <p class="gold-heading">
+                        THE CELEBRATION
+                    </p>
+
+                    <h2 class="section-title">
+                        Nikah Ceremony
+                    </h2>
+
+
+                    <div class="detail-group">
+
+                        <p class="detail-label">DATE</p>
+
+                        <p class="detail-value">
+                            Sunday, 27 December 2026
+                        </p>
+
+                    </div>
+
+
+                    <div class="detail-group">
+
+                        <p class="detail-label">TIME</p>
+
+                        <p class="detail-value">
+                            11:00 AM – 2:00 PM
+                        </p>
+
+                    </div>
+
+
+                    <div class="detail-group">
+
+                        <p class="detail-label">VENUE</p>
+
+                        <h3 class="venue-name">
+                            Rukmani Mahal
+                        </h3>
+
+
+                        <div class="action-buttons">
+
+                            <a
+                                href="https://share.google/rp9PZsEmmBS58CoJY"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="action-button">
+
+                                <span>GET DIRECTIONS</span>
+                                <span>↗</span>
+
+                            </a>
+
+
+                            <a
+                                href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikah+Ceremony+%E2%80%94+M.+Jameer+Ahamad+%26+S.+Sapna+Banu&dates=20261227T053000Z%2F20261227T083000Z&ctz=Asia%2FKolkata&location=Rukmani+Mahal&details=With+the+blessings+of+Allah%2C+we+joyfully+invite+you+to+the+Nikah+of+M.+Jameer+Ahamad+and+S.+Sapna+Banu."
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="action-button">
+
+                                <span>ADD TO CALENDAR</span>
+                                <span>↗</span>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==================================
+                 PAGE 6: FAMILY & FRIENDS
+            =================================== -->
+
+            <section class="invitation-page page-six">
+
+                <div class="page-content">
+
+                    <p class="gold-heading">
+                        WITH BEST COMPLIMENTS FROM
+                    </p>
+
+                    <div class="ornament-divider">
+                        <span></span>
+                        <b>❧</b>
+                        <span></span>
+                    </div>
+
+                    <h2 class="family-title">
+                        Family & Friends
+                    </h2>
+
+                    <p class="family-message">
+                        Your presence and duas would be the greatest
+                        gift as we begin this new chapter.
+                    </p>
+
+                    <p class="closing-arabic" lang="ar" dir="rtl">
+                        جَزَاكُمُ اللَّهُ خَيْرًا
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ==================================
+                 PAGE 7: SHARE INVITATION
+            =================================== -->
+
+            <section class="share-section">
+
+                <p class="gold-heading">
+                    CELEBRATE WITH US
+                </p>
+
+                <button
+                    class="share-button"
+                    id="shareInvitation">
+
+                    SHARE INVITATION
+
+                </button>
+
+                <h2 class="share-names">
+                    Jameer & Sapna
+                </h2>
+
+                <p class="share-date">
+                    27 · 12 · 2026
+                </p>
+
+                <p class="share-footer">
+                    MADE WITH LOVE & DUAS
+                </p>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
