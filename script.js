@@ -17,6 +17,62 @@ document.addEventListener("DOMContentLoaded", () => {
     let countdownInterval = null;
     let petalInterval = null;
 
+    let autoScrollTimer = null;
+    let hasUserScrolled = false;
+    let hasAutoScrolled = false;
+
+    /* =====================================
+   AUTO SCROLL HINT
+===================================== */
+
+    function startAutoScrollHint() {
+
+        // Do not repeat the automatic scroll
+        if (hasAutoScrolled) return;
+
+        hasUserScrolled = false;
+
+        // Clear any previous timer
+        clearTimeout(autoScrollTimer);
+
+        // Detect whether the visitor starts scrolling
+        const cancelAutoScroll = () => {
+
+            hasUserScrolled = true;
+
+            clearTimeout(autoScrollTimer);
+
+            window.removeEventListener("scroll", cancelAutoScroll);
+            window.removeEventListener("touchmove", cancelAutoScroll);
+            window.removeEventListener("wheel", cancelAutoScroll);
+
+        };
+
+        window.addEventListener("scroll", cancelAutoScroll, { passive: true });
+        window.addEventListener("touchmove", cancelAutoScroll, { passive: true });
+        window.addEventListener("wheel", cancelAutoScroll, { passive: true });
+
+        // Wait 5 seconds before showing the scroll hint
+        autoScrollTimer = setTimeout(() => {
+
+            if (hasUserScrolled || hasAutoScrolled) return;
+
+            hasAutoScrolled = true;
+
+            window.scrollBy({
+                top: 170,
+                behavior: "smooth"
+            });
+
+            // Remove listeners after the automatic scroll
+            window.removeEventListener("scroll", cancelAutoScroll);
+            window.removeEventListener("touchmove", cancelAutoScroll);
+            window.removeEventListener("wheel", cancelAutoScroll);
+
+        }, 5000);
+
+    }
+
 
     /* =====================================
        1. OPEN INVITATION
@@ -31,6 +87,9 @@ document.addEventListener("DOMContentLoaded", () => {
             top: 0,
             behavior: "smooth"
         });
+
+        // Gently hint that more invitation content is below
+        startAutoScrollHint();
 
         initializeCalendar();
         initializeCountdown();
