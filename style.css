@@ -1,4 +1,3 @@
-
 /* =========================================
    GLOBAL
 ========================================= */
@@ -161,9 +160,21 @@ body {
 }
 
 @keyframes heartbeat {
-    0%, 100% { transform: scale(1); }
-    15%, 45% { transform: scale(1.2); }
-    30%, 60% { transform: scale(1); }
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    15%,
+    45% {
+        transform: scale(1.2);
+    }
+
+    30%,
+    60% {
+        transform: scale(1);
+    }
 }
 
 
@@ -195,7 +206,8 @@ body {
 .petal-container {
     position: fixed;
     inset: 0;
-    z-index: 3; /* Above invitation content, below music control */
+    z-index: 3;
+    /* Above invitation content, below music control */
     overflow: hidden;
     pointer-events: none;
 }
@@ -208,12 +220,10 @@ body {
     width: 12px;
     height: 16px;
 
-    background: linear-gradient(
-        135deg,
-        #e9b8bd 0%,
-        #f3d9d8 48%,
-        #d99ba5 100%
-    );
+    background: linear-gradient(135deg,
+            #e9b8bd 0%,
+            #f3d9d8 48%,
+            #d99ba5 100%);
 
     border-radius: 80% 10% 80% 10%;
     opacity: 0.62;
@@ -294,7 +304,9 @@ body {
 }
 
 @keyframes music-pulse {
-    0%, 100% {
+
+    0%,
+    100% {
         box-shadow: 0 0 0 0 rgba(182, 154, 96, 0.2);
     }
 
@@ -520,7 +532,7 @@ body {
     font-weight: 400;
 }
 
-.couple-divider + .person-name {
+.couple-divider+.person-name {
     margin-top: 0;
 }
 
@@ -854,7 +866,23 @@ body {
 
 
 /* =========================================
-   PAGE 6 - FAMILY
+   PAGE 6 - WALIMA
+========================================= */
+
+.page-walima {
+    min-height: 700px;
+}
+
+.walima-address {
+    font-size: 21px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+
+
+/* =========================================
+   PAGE 7 - FAMILY
 ========================================= */
 
 .page-six {
@@ -953,12 +981,29 @@ body {
         margin-bottom: 25px;
     }
 
-    .page-one { min-height: 690px; }
-    .page-two { min-height: 470px; }
-    .page-three { min-height: 560px; }
-    .page-four { min-height: 650px; }
-    .page-five { min-height: 640px; }
-    .page-six { min-height: 420px; }
+    .page-one {
+        min-height: 690px;
+    }
+
+    .page-two {
+        min-height: 470px;
+    }
+
+    .page-three {
+        min-height: 560px;
+    }
+
+    .page-four {
+        min-height: 650px;
+    }
+
+    .page-five {
+        min-height: 640px;
+    }
+
+    .page-six {
+        min-height: 420px;
+    }
 
     .person-name {
         font-size: clamp(42px, 11vw, 55px);
@@ -1042,6 +1087,14 @@ body {
 
     .reveal-heading {
         font-size: 9px;
+    }
+
+    .page-walima {
+        min-height: 640px;
+    }
+
+    .walima-address {
+        font-size: 18px;
     }
 }
 

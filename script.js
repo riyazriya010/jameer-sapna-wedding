@@ -594,19 +594,41 @@ document.addEventListener("DOMContentLoaded", () => {
 
     shareButton.addEventListener("click", async () => {
 
-        const shareData = {
+        // const shareData = {
 
-            title: "The Nikah of M. Jameer Ahamad & S. Sapna Banu",
+        //     title: "The Nikah of M. Jameer Ahamad & S. Sapna Banu",
 
-            text:
-                "With the blessings of Allah, we joyfully invite you to the Nikah of M. Jameer Ahamad & S. Sapna Banu.\n\n" +
-                "Date: Sunday, 27 December 2026\n" +
-                "Time: 11:00 AM – 2:00 PM\n" +
-                "Venue: Rukmani Mahal",
+        //     text:
+        //         "With the blessings of Allah, we joyfully invite you to the Nikah of M. Jameer Ahamad & S. Sapna Banu.\n\n" +
+        //         "Date: Sunday, 27 December 2026\n" +
+        //         "Time: 11:00 AM – 2:00 PM\n" +
+        //         "Venue: Rukmani Mahal",
 
-            url: window.location.href
+        //     url: window.location.href
 
-        };
+        // };
+
+
+
+const shareData = {
+    title: "The Nikah & Walima of M. Jameer Ahamad & S. Sapna Banu",
+
+    text:
+        "With the blessings of Allah, we joyfully invite you to celebrate the wedding of M. Jameer Ahamad & S. Sapna Banu.\n\n" +
+
+        "NIKAH CEREMONY\n" +
+        "Date: Sunday, 27 December 2026\n" +
+        "Time: 11:00 AM – 2:00 PM\n" +
+        "Venue: Rukmani Mahal, Dharapuram\n\n" +
+
+        "WALIMA\n" +
+        "Date: Tuesday, 29 December 2026\n" +
+        "Hijri Date: 19 Rajab 1448 AH\n" +
+        "Time: 11:00 AM – 2:00 PM\n" +
+        "Venue: Thai Mahal, Palli Veethi, Karumbukkadai, Coimbatore – 641008",
+
+    url: window.location.href
+};
 
 
         try {
